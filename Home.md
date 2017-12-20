@@ -1,6 +1,6 @@
 Welcome to the com.castsoftware.labs.qm830.repair wiki!
 
->Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available _by CAST User Community_ and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
@@ -11,13 +11,13 @@ The exact list is available below in section **TBC**
 When your JEE or .NET analysis need complete and accurate descriptions, in order to favor CED and AED consumption.
 It allow also better CISQ and CWE coverage estimation.
 
-It does not affect the analysis results in any mean. It does only affect the QRs descriptions.
+It does not affect the analysis results in any mean. It does only change the QRs descriptions.
 
 
 # CAST AIP compatibility
 
 This extension is **applicable to AIP 8.3.0 only** for the moment.
-It does not apply to former releases, since the target QR where not present.
+It does not apply to former releases, since the target QRs were not present.
 
 
 # Supported DBMS servers
@@ -47,14 +47,29 @@ Correct (enhanced) descriptions for the following quality rules, contributing to
 
 | 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                     |
-| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                |
+| 8152        | Avoid having transaction with the Thread.Sleep method in a loop                               |
 
 
-| 61004       | Architecture - OS and Platform Independence                                                   | 
+| 61018       | Efficiency - Memory, Network and Disk Space Management                                        | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2106004     | XQuery: XQueryVersionCheck                                                                    |
+| 8154        | Avoid using GC.Collect()                                                                      |
 
+
+| 66065       | Secure Coding - Time and State                                                                | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 8158        | Runtime Resource Management Control Element in a Component Built to Run on Application Servers|
+
+
+| 66066       | Secure Coding - Encapsulation                                                                 | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 8148        | Avoid artifacts having Incorrect Type Conversion or Cast                                      |
+
+
+| 66069       | Programming Practices - Unexpected Behavior                                                   | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 8150        | Avoid using Parse for primitive types, use instead TryParse                                   |
+| 8156        | Persistent classes should implement GetHashCode() and Equals()                                |
+ 
 
 
 # Known issues
